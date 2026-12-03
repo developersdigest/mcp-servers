@@ -1,0 +1,11 @@
+{
+  "name": "BadgeBeacon",
+  "description": "Verify certificates, validate Open Badges, and issue Ed25519-signed digital credentials.",
+  "transport": [
+    "streamable-http"
+  ],
+  "oauth": false,
+  "config": {
+    "url": "https://api.badgebeacon.com/api/mcp"
+  }
+}
