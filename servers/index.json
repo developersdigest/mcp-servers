@@ -41,7 +41,7 @@
   "graphite",
   "railway",
   "replicate",
-  "aws-documentation",
+  "aws-docs",
   "select-star",
   "sonarqube",
   "ms-learn-docs",
@@ -56,5 +56,6 @@
   "mercado-libre",
   "render",
   "azure-devops",
-  "webflow"
+  "webflow",
+  "badgebeacon"
 ]
