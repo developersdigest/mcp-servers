@@ -1,0 +1,11 @@
+{
+  "name": "Propheus Digital Atlas",
+  "description": "Real-world US location intelligence for AI agents across 20 tools: demographics, household spending, livability scores, H3-9 spatial economics, places, drive/walk trade areas, lookalike areas, and site scorecards across all 50 states.",
+  "transport": [
+    "streamable-http"
+  ],
+  "oauth": true,
+  "config": {
+    "url": "https://mcp.propheus.com/mcp"
+  }
+}
