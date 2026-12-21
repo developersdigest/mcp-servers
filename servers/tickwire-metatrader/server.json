@@ -1,0 +1,13 @@
+{
+  "name": "Tickwire for MetaTrader",
+  "description": "Hosted MetaTrader 4 and 5 account data and scoped trading for AI agents.",
+  "transport": [
+    "streamable-http"
+  ],
+  "domains": ["tickwire.io"],
+  "icon": "./icon.svg",
+  "oauth": true,
+  "config": {
+    "url": "https://api.tickwire.io/mcp"
+  }
+}
