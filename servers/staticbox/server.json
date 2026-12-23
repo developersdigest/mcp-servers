@@ -1,0 +1,15 @@
+{
+  "name": "StaticBox",
+  "description": "Hosted Chrome for AI agents to test your own sites. Stays signed in; you approve and watch live.",
+  "transport": [
+    "streamable-http"
+  ],
+  "domains": [
+    "staticbox.co"
+  ],
+  "icon": "./icon.svg",
+  "oauth": true,
+  "config": {
+    "url": "https://staticbox.co/mcp"
+  }
+}
