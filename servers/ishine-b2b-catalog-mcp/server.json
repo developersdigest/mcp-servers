@@ -1,0 +1,15 @@
+{
+  "name": "iShine B2B Catalog MCP",
+  "description": "B2B product catalogue, MOQ and certification scope for iShine (IPL and LED light-therapy devices).",
+  "transport": [
+    "streamable-http"
+  ],
+  "domains": [
+    "iplmanufacturer.com"
+  ],
+  "icon": "./icon.svg",
+  "oauth": false,
+  "config": {
+    "url": "https://mcp.iplmanufacturer.com/mcp"
+  }
+}
